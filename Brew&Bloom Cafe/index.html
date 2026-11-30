@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bloom Cafe | คาเฟ่และเบเกอรีโฮมเมดสไตล์มินิมอล</title>
+    <!-- Google Fonts: Prompt สำหรับภาษาไทย และ Playfair Display สำหรับภาษาอังกฤษ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Sticky Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo-link">
+                <img src="images/logo.png" alt="Brew & Bloom Cafe Logo" class="nav-logo">
+                <span class="brand-name">Brew & Bloom Cafe</span>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="เปิดเมนู">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">หน้าแรก</a></li>
+                    <li><a href="#highlights" class="nav-link">จุดเด่นร้าน</a></li>
+                    <li><a href="#menu" class="nav-link">เมนูแนะนำ</a></li>
+                    <li><a href="#promotion" class="nav-link">โปรโมชั่น</a></li>
+                    <li><a href="#contact" class="nav-link">ติดต่อเรา</a></li>
+                </ul>
+                <button class="btn btn-primary nav-cta open-modal-btn" data-item="จองโต๊ะ / สั่งซื้อล่วงหน้า">สั่งซื้อ / จองโต๊ะ</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 2. Hero Section -->
+    <section id="home" class="hero" style="background-image: linear-gradient(rgba(30, 19, 14, 0.65), rgba(30, 19, 14, 0.72)), url('images/banner.jpg');">
+        <div class="container hero-content">
+            <span class="hero-badge">Minimalist Cafe & Homemade Bakery</span>
+            <h1>พื้นที่พักผ่อนแสนอบอุ่น<br>พร้อมกาแฟแก้วโปรดและเบเกอรีอบสดใหม่</h1>
+            <p>คาเฟ่สไตล์มินิมอล บรรยากาศเงียบสงบ นั่งทำงานสบาย มี Wi-Fi แรง ปลั๊กไฟครบ และที่จอดรถกว้างขวาง</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">ดูเมนูแนะนำ</a>
+                <a href="#contact" class="btn btn-outline">แผนที่มาร้าน</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Highlights / Features Section -->
+    <section id="highlights" class="section highlights-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">WHY CHOOSE US</span>
+                <h2>จุดเด่นและสิ่งอำนวยความสะดวก</h2>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="icon-wrapper">
+                        <img src="images/icon-01.png" alt="บรรยากาศมินิมอลอบอุ่น">
+                    </div>
+                    <h3>บรรยากาศอบอุ่นมินิมอล</h3>
+                    <p>ตกแต่งด้วยโทนสีธรรมชาติ โปร่งโล่ง เงียบสงบ เหมาะสำหรับการพักผ่อนและพูดคุย</p>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="icon-wrapper">
+                        <img src="images/icon-02.png" alt="กาแฟคัดพิเศษและเบเกอรีโฮมเมด">
+                    </div>
+                    <h3>กาแฟคัดพิเศษ & เบเกอรีโฮมเมด</h3>
+                    <p>เมล็ดกาแฟคั่วสดใหม่ ชงแก้วต่อแก้ว คู่กับขนมอบโฮมเมดหอมกรุ่นจากเตาทุกเช้า</p>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="icon-wrapper">
+                        <img src="images/icon-03.png" alt="โปรโมชั่นสุดคุ้ม">
+                    </div>
+                    <h3>ชุดสุดคุ้มสำหรับทุกคน</h3>
+                    <p>มีเซตเครื่องดื่มและเบเกอรีราคาพิเศษ ให้คุณอร่อยคุ้มค่าได้ทุกวัน</p>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="icon-wrapper">
+                        <img src="images/icon-04.png" alt="ที่จอดรถกว้างขวาง">
+                    </div>
+                    <h3>ที่จอดรถกว้างขวาง</h3>
+                    <p>เดินทางสะดวกสบาย รองรับรถยนต์และรถจักรยานยนต์ได้จำนวนมาก</p>
+                </div>
+
+                <div class="highlight-card">
+                    <div class="icon-wrapper">
+                        <img src="images/icon-05.png" alt="Free Wi-Fi และปลั๊กไฟ">
+                    </div>
+                    <h3>Free Wi-Fi & ปลั๊กไฟครบ</h3>
+                    <p>อินเทอร์เน็ตความเร็วสูงพร้อมปลั๊กไฟทุกจุดนั่ง รองรับการทำงานและอ่านหนังสือ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Signature Menu Section -->
+    <section id="menu" class="section menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">SIGNATURE MENU</span>
+                <h2>เมนูยอดนิยมประจำร้าน</h2>
+                <div class="accent-line"></div>
+                <p class="section-desc">คัดสรรวัตถุดิบคุณภาพ ชงสดใหม่ทุกแก้ว และอบสดใหม่ทุกเช้า</p>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Product 1 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="images/product-01.jpg" alt="ไอซ์ มัทฉะ ลาเต้ (Iced Matcha Latte)">
+                    </div>
+                    <div class="menu-card-footer">
+                        <div class="menu-info">
+                            <h3>ไอซ์ มัทฉะ ลาเต้</h3>
+                            <span class="price-tag">85 บาท</span>
+                        </div>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-item="ไอซ์ มัทฉะ ลาเต้ (85 บาท)">สั่งซื้อเลย</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="images/product-02.jpg" alt="ขนมปังอบเนย (Buttered Toast)">
+                    </div>
+                    <div class="menu-card-footer">
+                        <div class="menu-info">
+                            <h3>ขนมปังอบเนย</h3>
+                            <span class="price-tag">85 บาท</span>
+                        </div>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-item="ขนมปังอบเนย (85 บาท)">สั่งซื้อเลย</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="images/product-03.jpg" alt="กาแฟสด (Fresh Coffee)">
+                    </div>
+                    <div class="menu-card-footer">
+                        <div class="menu-info">
+                            <h3>กาแฟสด</h3>
+                            <span class="price-tag">85 บาท</span>
+                        </div>
+                        <button class="btn btn-primary btn-block open-modal-btn" data-item="กาแฟสด (85 บาท)">สั่งซื้อเลย</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Promotion Section -->
+    <section id="promotion" class="section promo-section">
+        <div class="container">
+            <div class="promo-container">
+                <div class="promo-image">
+                    <img src="images/promotion.jpg" alt="โปรโมชั่นพิเศษ Brew & Bloom Cafe">
+                </div>
+                <div class="promo-content">
+                    <span class="promo-badge">SPECIAL PROMOTION</span>
+                    <h2>โปรโมชั่นพิเศษสำหรับคุณและครอบครัว</h2>
+                    <div class="accent-line left"></div>
+                    <p class="promo-highlight-text">ชุดสุดคุ้มสำหรับครอบครัว อร่อยครบทั้งเครื่องดื่มซิกเนเจอร์และเบเกอรีโฮมเมดอบสดใหม่</p>
+                    <ul class="promo-details">
+                        <li><strong>เปิดบริการทุกวัน:</strong> เวลา <span class="gold-highlight">08.30 น. – 17.30 น.</span></li>
+                        <li><strong>บริการ:</strong> นั่งทานที่ร้าน (Free Wi-Fi + ปลั๊กไฟ) / สั่งกลับบ้าน / จองโต๊ะล่วงหน้า</li>
+                        <li><strong>โทรศัพท์:</strong> 080-***-****</li>
+                    </ul>
+                    <button class="btn btn-primary btn-large open-modal-btn" data-item="ชุดสุดคุ้มสำหรับครอบครัว (โปรโมชั่นพิเศษ)">สั่งซื้อ / จองโต๊ะล่วงหน้า</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Footer / Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo-box">
+                    <img src="images/logo.png" alt="Brew & Bloom Cafe" class="footer-logo">
+                    <h3>Brew & Bloom Cafe</h3>
+                </div>
+                <p>ร้านกาแฟและเบเกอรีโฮมเมดสไตล์มินิมอล พื้นที่แห่งความสุขสำหรับคอกาแฟและคนรักเบเกอรี พร้อมสิ่งอำนวยความสะดวกครบครัน</p>
+            </div>
+
+            <div class="footer-info">
+                <h4>ข้อมูลติดต่อ & เวลาทำการ</h4>
+                <ul>
+                    <li><strong>เวลาเปิด-ปิด:</strong> ทุกวัน 08.30 น. – 17.30 น.</li>
+                    <li><strong>เบอร์โทรศัพท์:</strong> 080-***-****</li>
+                    <li><strong>อีเมล:</strong> Brew&Bloom Cafe@CAFE.com</li>
+                    <li><strong>ที่จอดรถ:</strong> มีพื้นที่จอดรถกว้างขวางหน้าร้าน</li>
+                </ul>
+            </div>
+
+            <div class="footer-actions">
+                <h4>การเดินทางและช่องทางออนไลน์</h4>
+                <p>ปักหมุดเดินทางมาที่ร้านได้ง่ายๆ ผ่านแผนที่</p>
+                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-block">เปิดใน Google Maps</a>
+                <div class="social-links">
+                    <a href="#contact" aria-label="Facebook">Facebook</a>
+                    <span>•</span>
+                    <a href="#contact" aria-label="LINE">LINE Official</a>
+                    <span>•</span>
+                    <a href="#contact" aria-label="Instagram">Instagram</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Brew & Bloom Cafe. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Order / Reservation Modal -->
+    <div class="modal-overlay" id="orderModal">
+        <div class="modal-box">
+            <button class="modal-close" id="closeModalBtn" aria-label="ปิดหน้าต่าง">&times;</button>
+            <h3>สั่งซื้อ / จองโต๊ะล่วงหน้า</h3>
+            <p class="modal-subtitle">รายการที่เลือก: <span id="selectedItemText" class="gold-highlight">ทั่วไป</span></p>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label for="customerName">ชื่อผู้ติดต่อ</label>
+                    <input type="text" id="customerName" required placeholder="ระบุชื่อของคุณ">
+                </div>
+                <div class="form-group">
+                    <label for="customerPhone">เบอร์โทรศัพท์</label>
+                    <input type="tel" id="customerPhone" required placeholder="เช่น 080-123-4567">
+                </div>
+                <div class="form-group">
+                    <label for="serviceType">รูปแบบบริการ</label>
+                    <select id="serviceType">
+                        <option value="สั่งซื้อรับหน้าร้าน">สั่งซื้อรับหน้าร้าน (Take Away)</option>
+                        <option value="จองโต๊ะนั่งที่ร้าน">จองโต๊ะนั่งที่ร้าน (Dine-in)</option>
+                        <option value="จัดส่งเดลิเวอรี">จัดส่งเดลิเวอรี (Delivery)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="orderNote">รายละเอียดเพิ่มเติม / เวลาที่เข้ามารับ</label>
+                    <textarea id="orderNote" rows="3" placeholder="ระบุจำนวนแก้ว ระดับความหวาน หรือเวลาที่ต้องการจองโต๊ะ"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">ยืนยันการทำรายการ</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
